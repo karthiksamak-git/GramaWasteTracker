@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಗ್ರಾಮ ವೇಸ್ಟ್ ಟ್ರ್ಯಾಕರ್</string>
+    <string name="splash_tagline">ಸ್ವಚ್ಛ ಗ್ರಾಮ ನಿಮ್ಮ ಹೆಜ್ಜೆಯಿಂದ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ.</string>
+    <string name="splash_tagline_kannada">ಸ್ವಚ್ಛ ಗ್ರಾಮ ನಿಮ್ಮ ಹೆಜ್ಜೆಯಿಂದ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ.</string>
+    <string name="login_title">ಲಾಗಿನ್</string>
+    <string name="register_title">ಖಾತೆ ತೆರೆಯಿರಿ</string>
+    <string name="email_label">ಇಮೇಲ್</string>
+    <string name="password_label">ಪಾಸ್‌ವರ್ಡ್</string>
+    <string name="display_name_label">ಹೆಸರು</string>
+    <string name="role_label">ಪಾತ್ರ</string>
+    <string name="role_resident">ನಿವಾಸಿ</string>
+    <string name="role_driver">ಚಾಲಕ</string>
+    <string name="role_admin">ನಿರ್ವಾಹಕ</string>
+    <string name="login_button">ಲಾಗಿನ್</string>
+    <string name="register_button">ನೋಂದಣಿ</string>
+    <string name="toggle_register">ಖಾತೆ ಬೇಕೇ? ನೋಂದಣಿ</string>
+    <string name="toggle_login">ಖಾತೆ ಇದೆಯೇ? ಲಾಗಿನ್</string>
+    <string name="validation_email">ಮಾನ್ಯ ಇಮೇಲ್ ನಮೂದಿಸಿ.</string>
+    <string name="validation_password">ಪಾಸ್‌ವರ್ಡ್ ಕನಿಷ್ಠ 6 ಅಕ್ಷರಗಳಾಗಿರಬೇಕು.</string>
+    <string name="validation_name">ದಯವಿಟ್ಟು ನಿಮ್ಮ ಹೆಸರು ನಮೂದಿಸಿ.</string>
+    <string name="auth_error">ದೃಢೀಕರಣ ವಿಫಲವಾಗಿದೆ. ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.</string>
+    <string name="loading">ಲೋಡ್ ಆಗುತ್ತಿದೆ…</string>
+
+    <string name="tab_live_map">ಲೈವ್ ನಕ್ಷೆ</string>
+    <string name="tab_blackspot">ಬ್ಲಾಕ್‌ಸ್ಪಾಟ್</string>
+    <string name="tab_waste_guide">ತ್ಯಾಜ್ಯ ಮಾರ್ಗದರ್ಶಿ</string>
+    <string name="tab_profile">ಪ್ರೊಫೈಲ್</string>
+
+    <string name="tractor_distance_m">ಟ್ರ್ಯಾಕ್ಟರ್ %1$d ಮೀಟರ್ ದೂರದಲ್ಲಿದೆ</string>
+    <string name="tractor_distance_unknown">ಟ್ರ್ಯಾಕ್ಟರ್ ಸ್ಥಳಕ್ಕಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ…</string>
+    <string name="tractor_offline">ಟ್ರ್ಯಾಕ್ಟರ್ ಆಫ್‌ಲೈನ್</string>
+    <string name="location_permission_rationale">ದೂರ ಮತ್ತು ನಕ್ಷೆಗೆ ಸ್ಥಳ ಅನುಮತಿ ಬೇಕು.</string>
+
+    <string name="blackspot_capture">ಫೋಟೋ ತೆಗೆಯಿರಿ</string>
+    <string name="blackspot_submit">ವರದಿ ಸಲ್ಲಿಸಿ</string>
+    <string name="blackspot_success">ವರದಿ ಯಶಸ್ವಿಯಾಗಿ ಸಲ್ಲಿಕೆಯಾಯಿತು.</string>
+    <string name="blackspot_failure">ವರದಿ ಸಲ್ಲಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</string>
+    <string name="blackspot_preview">ಮುನ್ನೋಟ</string>
+    <string name="camera_permission_rationale">ಬ್ಲಾಕ್‌ಸ್ಪಾಟ್ ಫೋಟೋಗೆ ಕ್ಯಾಮೆರಾ ಬೇಕು.</string>
+
+    <string name="waste_guide_capture">ತ್ಯಾಜ್ಯದ ಫೋಟೋ</string>
+    <string name="waste_guide_analyze">ವಿಶ್ಲೇಷಿಸಿ</string>
+    <string name="waste_guide_result_dry">ಒಣ ತ್ಯಾಜ್ಯ</string>
+    <string name="waste_guide_result_wet">ಒದ್ದೆ ತ್ಯಾಜ್ಯ</string>
+    <string name="waste_guide_result_hazardous">ಅಪಾಯಕಾರಿ</string>
+    <string name="waste_guide_result_unknown">ವರ್ಗೀಕರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ</string>
+    <string name="waste_guide_instructions_dry">ಕಾಗದ, ಪ್ಲಾಸ್ಟಿಕ್, ಲೋಹ ಬೇರ್ಪಡಿಸಿ. ಒಣ ತ್ಯಾಜ್ಯ ಬಿನ್‌ಗೆ ಹಾಕಿ ಅಥವಾ ವಾಹನಕ್ಕೆ ಪ್ರತ್ಯೇಕವಾಗಿ ನೀಡಿ.</string>
+    <string name="waste_guide_instructions_wet">ಸಾಧ್ಯವಾದರೆ ಕಾಂಪೋಸ್ಟ್ ಮಾಡಿ ಅಥವಾ ಒದ್ದೆ ತ್ಯಾಜ್ಯ ಬಿನ್ ಬಳಸಿ. ಒಣ ತ್ಯಾಜ್ಯದೊಂದಿಗೆ ಬೆರೆಸಬೇಡಿ.</string>
+    <string name="waste_guide_instructions_hazardous">ಸುಡಬೇಡಿ, ಮನೆ ತ್ಯಾಜ್ಯದೊಂದಿಗೆ ಬೆರೆಸಬೇಡಿ. ನಿಯೋಜಿತ ಸಂಗ್ರಹಣಾ ಬಿಂದುವಿಗೆ ತೆಗೆದುಕೊಂಡು ಹೋಗಿ ಅಥವಾ ಪಂಚಾಯತಿ ಕಚೇರಿಗೆ ತಿಳಿಸಿ.</string>
+    <string name="waste_guide_instructions_unknown">ಅನಿಶ್ಚಿತವಾದಾಗ, ವಾರ್ಡ್ ಮೇಲ್ವಿಚಾರಕರನ್ನು ಕೇಳಿ ಅಥವಾ ಲೇಬಲ್ ಮಿಶ್ರ ತ್ಯಾಜ್ಯ ಪ್ರದೇಶವಿದ್ದರೆ ಅಲ್ಲಿ ಇಡಿ.</string>
+
+    <string name="profile_title">ಪ್ರೊಫೈಲ್</string>
+    <string name="profile_save_home">ಪ್ರಸ್ತುತ ಸ್ಥಳವನ್ನು ಮನೆಯೆಂದು ಉಳಿಸಿ</string>
+    <string name="profile_home_saved">ಮನೆಯ ಸ್ಥಳ ಉಳಿಸಲಾಗಿದೆ.</string>
+    <string name="profile_logout">ಲಾಗ್ ಔಟ್</string>
+    <string name="profile_language_toggle">English / ಕನ್ನಡ</string>
+
+    <string name="driver_title">ಚಾಲಕ ಟ್ರ್ಯಾಕಿಂಗ್</string>
+    <string name="driver_start_tracking">ಟ್ರ್ಯಾಕಿಂಗ್ ಪ್ರಾರಂಭ</string>
+    <string name="driver_stop_tracking">ಟ್ರ್ಯಾಕಿಂಗ್ ನಿಲ್ಲಿಸಿ</string>
+    <string name="driver_lat_lng">ಅಕ್ಷಾಂಶ: %1$.6f, ರೇಖಾಂಶ: %2$.6f</string>
+    <string name="driver_tracking_active">ಪ್ರತಿ 5 ಸೆಕೆಂಡುಗಳಿಗೆ ಸ್ಥಳ ಹಂಚಿಕೊಳ್ಳಲಾಗುತ್ತಿದೆ.</string>
+    <string name="driver_tracking_inactive">ಟ್ರ್ಯಾಕಿಂಗ್ ಆಫ್ ಆಗಿದೆ.</string>
+    <string name="driver_notification_channel">ಚಾಲಕ ಸ್ಥಳ</string>
+    <string name="driver_notification_title">ಟ್ರ್ಯಾಕಿಂಗ್ ಸಕ್ರಿಯ</string>
+    <string name="driver_notification_text">ನಿವಾಸಿಗಳೊಂದಿಗೆ ಟ್ರ್ಯಾಕ್ಟರ್ ಸ್ಥಳ ಹಂಚಿಕೊಳ್ಳಲಾಗುತ್ತಿದೆ.</string>
+
+    <string name="admin_title">ನಿರ್ವಾಹಕ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್</string>
+    <string name="admin_filter_all">ಎಲ್ಲಾ</string>
+    <string name="admin_filter_pending">ಬಾಕಿ</string>
+    <string name="admin_filter_resolved">ಪರಿಹರಿಸಲಾಗಿದೆ</string>
+    <string name="admin_reports_count">ವರದಿಗಳು: %1$d</string>
+    <string name="admin_mark_resolved">ಪರಿಹರಿಸಲಾಗಿದೆ ಎಂದು ಗುರುತಿಸಿ</string>
+    <string name="admin_report_detail">ವರದಿ ವಿವರಗಳು</string>
+    <string name="admin_address_loading">ವಿಳಾಸ ಪಡೆಯಲಾಗುತ್ತಿದೆ…</string>
+    <string name="admin_address_error">ವಿಳಾಸ ಲಭ್ಯವಿಲ್ಲ</string>
+
+    <string name="notification_proximity_title">ಕಸದ ವಾಹನ ಹತ್ತಿರದಲ್ಲಿದೆ</string>
+    <string name="notification_proximity_body">🚛 ಕಚರಾ ಗಾಡಿ 2 ರಸ್ತೆಗಳ ದೂರದಲ್ಲಿದೆ! ನಿಮ್ಮ ಕಸವನ್ನು ಹೊರಗೆ ತನ್ನಿರಿ.</string>
+
+    <string name="generic_error">ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
+    <string name="retry">ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ</string>
+    <string name="action_close">ಮುಚ್ಚಿ</string>
+    <string name="maps_key_missing">AndroidManifest ನಲ್ಲಿ ನಕ್ಷೆ API ಕೀ ಸೇರಿಸಿ.</string>
+</resources>

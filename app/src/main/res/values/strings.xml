@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Grama-Waste Tracker</string>
+    <string name="splash_tagline">A cleaner village starts with you.</string>
+    <string name="splash_tagline_kannada">ಸ್ವಚ್ಛ ಗ್ರಾಮ ನಿಮ್ಮ ಹೆಜ್ಜೆಯಿಂದ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ.</string>
+    <string name="login_title">Sign in</string>
+    <string name="register_title">Create account</string>
+    <string name="email_label">Email</string>
+    <string name="password_label">Password</string>
+    <string name="display_name_label">Display name</string>
+    <string name="role_label">Role</string>
+    <string name="role_resident">Resident</string>
+    <string name="role_driver">Driver</string>
+    <string name="role_admin">Admin</string>
+    <string name="login_button">Login</string>
+    <string name="register_button">Register</string>
+    <string name="toggle_register">Need an account? Register</string>
+    <string name="toggle_login">Have an account? Login</string>
+    <string name="validation_email">Enter a valid email address.</string>
+    <string name="validation_password">Password must be at least 6 characters.</string>
+    <string name="validation_name">Please enter your name.</string>
+    <string name="auth_error">Authentication failed. Check your details.</string>
+    <string name="loading">Loading…</string>
+
+    <string name="tab_live_map">Live map</string>
+    <string name="tab_blackspot">Blackspot</string>
+    <string name="tab_waste_guide">Waste guide</string>
+    <string name="tab_profile">Profile</string>
+
+    <string name="tractor_distance_m">Tractor is %1$d meters away</string>
+    <string name="tractor_distance_unknown">Waiting for tractor location…</string>
+    <string name="tractor_offline">Tractor is offline</string>
+    <string name="location_permission_rationale">Location is required to show distance and maps.</string>
+
+    <string name="blackspot_capture">Capture photo</string>
+    <string name="blackspot_submit">Submit report</string>
+    <string name="blackspot_success">Report submitted successfully.</string>
+    <string name="blackspot_failure">Could not submit report.</string>
+    <string name="blackspot_preview">Preview</string>
+    <string name="camera_permission_rationale">Camera access is needed to photograph blackspots.</string>
+
+    <string name="waste_guide_capture">Capture waste item</string>
+    <string name="waste_guide_analyze">Analyze</string>
+    <string name="waste_guide_result_dry">Dry waste</string>
+    <string name="waste_guide_result_wet">Wet waste</string>
+    <string name="waste_guide_result_hazardous">Hazardous</string>
+    <string name="waste_guide_result_unknown">Unable to classify</string>
+    <string name="waste_guide_instructions_dry">Segregate paper, plastics, and metals. Place in the dry waste bin or hand to the collection vehicle separately.</string>
+    <string name="waste_guide_instructions_wet">Compost if possible or use the wet waste bin. Avoid mixing with dry waste.</string>
+    <string name="waste_guide_instructions_hazardous">Do not burn or mix with household waste. Take to the designated hazardous collection point or inform the Panchayat office.</string>
+    <string name="waste_guide_instructions_unknown">When unsure, ask your ward supervisor or place items in the labeled mixed-waste area if available.</string>
+
+    <string name="profile_title">Profile</string>
+    <string name="profile_save_home">Save current location as home</string>
+    <string name="profile_home_saved">Home location saved.</string>
+    <string name="profile_logout">Logout</string>
+    <string name="profile_language_toggle">ಕನ್ನಡ / English</string>
+
+    <string name="driver_title">Driver tracking</string>
+    <string name="driver_start_tracking">Start tracking</string>
+    <string name="driver_stop_tracking">Stop tracking</string>
+    <string name="driver_lat_lng">Lat: %1$.6f, Lng: %2$.6f</string>
+    <string name="driver_tracking_active">Publishing location every 5 seconds.</string>
+    <string name="driver_tracking_inactive">Tracking is off.</string>
+    <string name="driver_notification_channel">Driver location</string>
+    <string name="driver_notification_title">Tracking active</string>
+    <string name="driver_notification_text">Sharing tractor location with residents.</string>
+
+    <string name="admin_title">Admin dashboard</string>
+    <string name="admin_filter_all">All</string>
+    <string name="admin_filter_pending">Pending</string>
+    <string name="admin_filter_resolved">Resolved</string>
+    <string name="admin_reports_count">Reports: %1$d</string>
+    <string name="admin_mark_resolved">Mark as resolved</string>
+    <string name="admin_report_detail">Report details</string>
+    <string name="admin_address_loading">Resolving address…</string>
+    <string name="admin_address_error">Address unavailable</string>
+
+    <string name="notification_proximity_title">Garbage truck nearby</string>
+    <string name="notification_proximity_body">🚛 Kachara Gaadi is 2 streets away! Bring your garbage out.</string>
+
+    <string name="generic_error">Something went wrong.</string>
+    <string name="retry">Retry</string>
+    <string name="action_close">Close</string>
+    <string name="maps_key_missing">Configure your Maps API key in AndroidManifest.</string>
+</resources>

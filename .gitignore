@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local Android/IDE files
+local.properties
+.idea/
+*.iml
+
+# Kotlin/Java build output
+.kotlin/
+*.class
+
+# Android generated packages
+*.apk
+*.aab
+*.ap_
+
+# Logs and crash dumps
+*.log
+hs_err_pid*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary local validation caches
+.gradle-user-home/
+.gradle-sandbox-home/
